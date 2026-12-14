@@ -1,0 +1,44 @@
+{
+  "name": "fsm",
+  "refine": true,
+  "coverage": [
+    {
+      "lines": 22,
+      "covered": 21,
+      "percent": 95.45454545454545,
+      "missing": [
+        24
+      ],
+      "branches": [
+        [
+          21,
+          24
+        ]
+      ],
+      "samples": 54
+    }
+  ],
+  "events": [
+    {
+      "attempt": 1,
+      "status": "pass",
+      "diagnostic": null
+    }
+  ],
+  "accepted": true,
+  "source": "api",
+  "backend": "icarus",
+  "independent": true,
+  "official": true,
+  "elapsed_seconds": 124.556,
+  "verified": true,
+  "agent_path": [
+    "stimulus",
+    "reference",
+    "execute",
+    "rtl",
+    "simulate",
+    "independent",
+    "official"
+  ]
+}

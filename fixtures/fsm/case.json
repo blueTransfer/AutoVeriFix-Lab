@@ -1,0 +1,33 @@
+{
+  "design": {
+    "top": "fsm",
+    "inputs": {
+      "RST": 1,
+      "IN": 1
+    },
+    "outputs": {
+      "MATCH": 1
+    },
+    "clock": "CLK",
+    "sample_before_edge": true
+  },
+  "spec": "design.txt",
+  "independent": "golden.sv",
+  "official": "official.sv",
+  "official_top": "main",
+  "replay": {
+    "initial": [
+      [1, 0], [0, 1], [0, 0], [0, 0]
+    ],
+    "model": "model.py",
+    "extensions": [
+      [
+        [0, 1], [0, 0], [0, 1], [0, 0], [0, 0], [0, 1], [0, 1], [0, 0], [0, 0], [0, 1], [0, 1], [0, 1], [0, 0], [0, 0], [0, 1], [0, 1], [0, 1], [0, 0], [0, 0], [0, 1], [0, 1], [0, 0], [0, 1], [0, 1]
+      ]
+    ],
+    "candidates": [
+      "initial.sv",
+      "final.sv"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "design": {
+    "top": "sat2",
+    "inputs": {
+      "rst": 1,
+      "en": 1,
+      "up": 1
+    },
+    "outputs": {
+      "q": 2
+    },
+    "clock": "clk",
+    "sample_before_edge": false
+  },
+  "spec": "design.txt",
+  "independent": "golden.sv",
+  "replay": {
+    "initial": [
+      [1, 0, 0], [0, 1, 0], [0, 1, 1]
+    ],
+    "model": "model.py",
+    "extensions": [
+      [
+        [0, 1, 1], [0, 1, 1], [0, 1, 1], [0, 0, 0], [0, 1, 0]
+      ]
+    ],
+    "candidates": [
+      "initial.sv",
+      "final.sv"
+    ]
+  }
+}

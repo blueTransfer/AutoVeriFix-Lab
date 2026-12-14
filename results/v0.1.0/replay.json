@@ -1,0 +1,100 @@
+{
+  "initial": [
+    {
+      "task": "sat2",
+      "coverage": 81.25,
+      "samples": 3,
+      "accepted": true,
+      "independent": false,
+      "official": null,
+      "sequence": [
+        "pass"
+      ]
+    },
+    {
+      "task": "adder_8bit",
+      "coverage": 77.77777777777777,
+      "samples": 3,
+      "accepted": true,
+      "independent": false,
+      "official": true,
+      "sequence": [
+        "compile",
+        "pass"
+      ]
+    },
+    {
+      "task": "JC_counter",
+      "coverage": 75.0,
+      "samples": 4,
+      "accepted": true,
+      "independent": false,
+      "official": null,
+      "sequence": [
+        "pass"
+      ]
+    },
+    {
+      "task": "fsm",
+      "coverage": 70.0,
+      "samples": 4,
+      "accepted": true,
+      "independent": false,
+      "official": true,
+      "sequence": [
+        "pass"
+      ]
+    }
+  ],
+  "feedback": [
+    {
+      "task": "sat2",
+      "coverage": 100.0,
+      "samples": 8,
+      "accepted": true,
+      "independent": true,
+      "official": null,
+      "sequence": [
+        "functional",
+        "pass"
+      ]
+    },
+    {
+      "task": "adder_8bit",
+      "coverage": 100.0,
+      "samples": 7,
+      "accepted": true,
+      "independent": true,
+      "official": true,
+      "sequence": [
+        "compile",
+        "functional",
+        "pass"
+      ]
+    },
+    {
+      "task": "JC_counter",
+      "coverage": 100.0,
+      "samples": 131,
+      "accepted": true,
+      "independent": true,
+      "official": null,
+      "sequence": [
+        "functional",
+        "pass"
+      ]
+    },
+    {
+      "task": "fsm",
+      "coverage": 100.0,
+      "samples": 28,
+      "accepted": true,
+      "independent": true,
+      "official": true,
+      "sequence": [
+        "functional",
+        "pass"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "design": {
+    "top": "adder_8bit",
+    "inputs": {
+      "a": 8,
+      "b": 8,
+      "cin": 1
+    },
+    "outputs": {
+      "sum": 8,
+      "cout": 1
+    },
+    "clock": null,
+    "sample_before_edge": false
+  },
+  "spec": "design.txt",
+  "independent": "golden.sv",
+  "official": "official.sv",
+  "official_top": "testbench",
+  "replay": {
+    "initial": [
+      [0, 0, 0], [3, 5, 1],
+      [127, 128, 0]
+    ],
+    "model": "model.py",
+    "extensions": [
+      [
+        [255, 0, 1],
+        [255, 255, 1],
+        [128, 128, 0],
+        [127, 128, 1]
+      ]
+    ],
+    "candidates": [
+      "syntax.sv",
+      "initial.sv",
+      "final.sv"
+    ]
+  }
+}
